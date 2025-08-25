@@ -46,8 +46,6 @@ Data Visualization – Charts (Bar, Line, Column), Filters, and Slicers.
 
 Business Analysis – Identified key trends to improve sales strategies.
 
-Dashboard Snapshot
-
 Key Insights
 
 Total Orders: 1000
